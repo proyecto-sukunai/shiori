@@ -33,7 +33,7 @@ Shiori AI es un asistente de inteligencia artificial para PC modestas con Window
 
 ## Dónde se desarrolló
 
-Shiori se desarrolla y se prueba en esta PC:
+Shiori se desarrolla y se prueba en esta PC. Es solo un dato informativo: **no son las especificaciones recomendadas ni las mínimas**. Lo que necesitas está en «Requisitos».
 
 | Componente | Modelo |
 |---|---|
