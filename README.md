@@ -6,6 +6,8 @@ Shiori AI es un asistente de inteligencia artificial para PC modestas con Window
 
 ### [⬇️ Descargar Shiori AI para Windows](https://github.com/proyecto-sukunai/shiori/releases/latest)
 
+![Shiori AI escribiendo un correo](shiori_chat.jpg)
+
 ## Qué puede hacer
 
 - **Chat con IA en tu laptop:** tus conversaciones se guardan en tu computadora.
@@ -28,6 +30,17 @@ Shiori AI es un asistente de inteligencia artificial para PC modestas con Window
    - **NVIDIA Nemotron 3 Nano 4B** (Q4_K_M, 2.6 GB): el mejor equilibrio.
    - **Gemma 3 1B** (0.7 GB): más rápido, con respuestas sencillas.
 4. Escribe tu primer mensaje.
+
+## Dónde se desarrolló
+
+Shiori se desarrolla y se prueba en esta PC:
+
+| Componente | Modelo |
+|---|---|
+| Procesador | Intel Xeon W-2155 (10 núcleos) |
+| Memoria | 16 GB de RAM DDR4 |
+| Tarjetas gráficas | NVIDIA Quadro P2000 (5 GB) y Quadro P1000 (4 GB); la captura se hizo solo con el procesador |
+| Sistema | Windows 10 Pro for Workstations |
 
 ## Preguntas frecuentes
 
