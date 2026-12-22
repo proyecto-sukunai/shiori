@@ -1,0 +1,34 @@
+POLÍTICA DE PRIVACIDAD DE SHIORI AI
+Última actualización: 5 de diciembre de 2026
+
+Shiori funciona en tu computadora. No tiene cuentas, no tiene servidores propios y no recopila
+estadísticas ni datos de uso. Nadie, incluido el autor, recibe tus conversaciones.
+
+1. QUÉ SE QUEDA EN TU COMPUTADORA
+- Tus conversaciones, tu nombre, tus personajes y tus ajustes se guardan en la carpeta de Shiori.
+- Los modelos de IA corren en tu propio equipo: lo que escribes no se envía a ninguna IA en internet.
+- Los documentos que abres con el botón + solo los lee el modelo local.
+- La clave de Tavily (si la usas) se guarda cifrada con tu cuenta de Windows.
+Para borrar todo, borra la carpeta de Shiori.
+
+2. CUÁNDO SE CONECTA A INTERNET (solo cuando tú usas la función)
+- "investiga sobre…", "imagen de…": envía el tema de búsqueda a DuckDuckGo (o a Tavily si lo
+  elegiste en Ajustes) y abre las páginas de los resultados.
+- "clima en…": envía el nombre de la ciudad a Open-Meteo.
+- "shiori noticias": lee las noticias públicas de Google Noticias.
+- "shiori busca…": abre tu navegador con la búsqueda.
+- "Buscar actualización del motor" (Ajustes): consulta y descarga llama.cpp desde GitHub
+  (github.com/ggml-org/llama.cpp). Solo cuando pulsas el botón; nunca en segundo plano.
+- Descargar modelos: se conecta a Hugging Face. Las descripciones de los modelos pueden traducirse
+  con Google Translate o MyMemory (solo el texto de la descripción del modelo, nunca tus datos).
+Cada servicio tiene su propia política de privacidad y puede ver tu dirección IP, como cualquier
+página web que visitas.
+
+3. LO QUE SHIORI NO HACE
+- No envía tus conversaciones, documentos ni archivos a ningún sitio.
+- No tiene publicidad ni rastreadores.
+- No abre puertos ni acepta conexiones de otros equipos (el motor solo escucha en tu propia PC
+  y está protegido con una clave).
+
+4. CONTACTO
+Si tienes dudas, abre un reporte ("issue") en la página del proyecto.

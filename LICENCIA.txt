@@ -1,0 +1,14 @@
+﻿TÉRMINOS DE USO DE SHIORI AI
+Copyright (C) 2026 Proyecto Sukunai. Al usar Shiori aceptas estos términos.
+
+1. LICENCIA DE USO
+Shiori es gratuita, pero no es software de código abierto. Su autor, Proyecto Sukunai, conserva todos los derechos. Puedes usarla gratis y copiarla para otras personas sin cobrar, sin modificarla y con todos sus archivos. No puedes venderla, publicarla como tuya ni distribuir versiones modificadas sin permiso. Esto no limita los derechos que te dan las licencias de los componentes de terceros (ver TERCEROS.txt) ni los que la ley te reconozca. Lo que crees con Shiori es tuyo, según la licencia del modelo que uses.
+
+2. LA IA PUEDE EQUIVOCARSE
+Shiori puede inventar o dar información incorrecta. Verifica lo importante; no sustituye el consejo de un profesional.
+
+3. USO RESPONSABLE
+Usa Shiori solo para fines legales. Eres responsable de lo que le pidas y de lo que hagas con sus respuestas. Los modelos que descargas son de terceros y tienen su propia licencia.
+
+4. SIN GARANTÍA
+Shiori se entrega "TAL CUAL", sin garantías de ningún tipo. En la máxima medida que permita la ley, su autor no responde por daños derivados de usarla o de no poder usarla.

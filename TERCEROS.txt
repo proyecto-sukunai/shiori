@@ -1,0 +1,59 @@
+SOFTWARE DE TERCEROS INCLUIDO EN SHIORI AI
+
+Shiori incluye los siguientes componentes. Cada uno conserva su propia licencia; los textos completos
+de las bibliotecas de Python van dentro de la carpeta _shiori (carpetas *.dist-info) o en el enlace.
+
+MOTOR DE IA (carpetas server y server_vulkan)
+- llama.cpp / ggml (versiones CPU y Vulkan) — MIT — Copyright (c) 2023-2026 The ggml authors —
+  https://github.com/ggml-org/llama.cpp
+- LLVM OpenMP (libomp.dll) — Apache 2.0 con excepción LLVM — ver server\LICENSE-LLVM-OpenMP
+
+PROGRAMA (carpeta _shiori)
+- Python 3.14 — PSF License — https://docs.python.org/3/license.html
+- Tcl/Tk — licencia BSD de Tcl/Tk — ver _shiori\_tk_data\license.terms
+- OpenSSL (libssl, libcrypto) — Apache 2.0
+- customtkinter — CC0 1.0 (dominio público)
+- requests — Apache 2.0
+- urllib3 — MIT · idna — BSD-3-Clause · charset-normalizer — MIT · certifi — MPL 2.0
+- beautifulsoup4 — MIT · soupsieve — MIT · lxml — BSD-3-Clause
+- ddgs — MIT · primp — MIT · fake-useragent — Apache 2.0
+- pypdf — BSD-3-Clause · python-docx — MIT
+- pypdfium2 — Apache 2.0 o BSD-3-Clause · PDFium (Google) — BSD-3-Clause — https://github.com/pypdfium2-team/pypdfium2
+- Pillow — MIT-CMU (HPND)
+- psutil — BSD-3-Clause · nvidia-ml-py — BSD
+- pywin32 — PSF
+- cryptography — Apache 2.0 o BSD-3-Clause
+- attrs — MIT · click — BSD-3-Clause · pydantic — MIT · h2 — MIT · websockets — BSD-3-Clause
+- Werkzeug — BSD-3-Clause · MarkupSafe — BSD-3-Clause · darkdetect — BSD-3-Clause
+- packaging — Apache 2.0 o BSD-2-Clause
+
+MODELOS DE IA
+Shiori no incluye modelos: los descargas tú desde Hugging Face en Ajustes → Descargar más modelos.
+Cada modelo tiene su propia licencia (por ejemplo, Gemma: Gemma Terms of Use; Nemotron: NVIDIA Open
+Model License; Qwen: Apache 2.0). Revísala en la página del modelo antes de usarlo.
+
+SERVICIOS EN LÍNEA (opcionales, ver PRIVACIDAD.txt)
+DuckDuckGo, Tavily, Open-Meteo, Google Noticias, Hugging Face, Google Translate y MyMemory.
+Shiori no está afiliado a ninguno de ellos.
+
+---------------------------------------------------------------------------------------------------
+Texto de la licencia MIT de llama.cpp:
+
+MIT License
+
+Copyright (c) 2023-2026 The ggml authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction,
+including without limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or
+substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT
+OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
